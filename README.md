@@ -227,7 +227,3 @@ Local persistence is stored under `data/`, including the ChromaDB directory and 
 ## Responsible use
 
 MOSAIC is intended to help researchers and analysts prioritise records for further examination. It is not a substitute for expert review, institutional investigation, legal advice or regulatory assessment. Treat all model-generated signals as leads requiring independent verification.
-
-## Acknowledgements
-
-Built as a multi-agent clinical-trial research-integrity auditing project. See the accompanying research paper for the problem formulation, related work, system design and controlled evaluation details.
